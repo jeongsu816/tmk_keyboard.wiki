@@ -6,6 +6,16 @@ Welcome to the tmk_keyboard wiki!
 
 Please refer here: https://github.com/tmk/tmk_keyboard/wiki#build-environment
 
+### for Ubuntu user
+
+It seems that avr-gcc package provided by ubuntu has some problem. Please download AVR GCC manually.
+
+1. Download AVR GCC from here: https://www.microchip.com/en-us/tools-resources/develop/microchip-studio/gcc-compilers
+1. Unzip downloaded file
+1. update PATH environment variable
+
+    $ export PATH=/path/to/avr8-gnu-toolchain-linux_x86_64/bin:${PATH}
+
 ## Prepare source code
 
 Download and prepare source code
